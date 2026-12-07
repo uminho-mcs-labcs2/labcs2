@@ -17,8 +17,10 @@ reconstruir um incidente e propor medidas de resposta.
   esclarecer dificuldades, continuando o trabalho durante a semana.
 - **Entrega:** um repositório por equipa, com um único relatório técnico em
   `week12/README.md` e evidência de suporte. Ambos os alunos devem contribuir.
-- **Prazo e canal de entrega:** sigam as indicações habituais da unidade
-  curricular ou as que forem anunciadas pela equipa docente.
+- **Prazo de entrega:** sábado, **12 de dezembro de 2026, às 23:59 AoE**
+  (*Anywhere on Earth*, UTC−12).
+- **Canal de entrega:** sigam as indicações habituais da unidade curricular
+  ou as que forem anunciadas pela equipa docente.
 
 O objectivo é explicar como chegaram às conclusões. Explorem ferramentas,
 registem tentativas falhadas e justifiquem as vossas decisões; a obtenção de
